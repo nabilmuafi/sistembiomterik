@@ -1,0 +1,2 @@
+target,n_file,n_seg,threshold,apcer_seg,bpcer_all,bpcer_target,acer,file_accepted,svm_vote_target,median_fake,median_genuine,median_impostor
+2,5,24,0.31147849559783936,0.625,0.10377358490566038,0.0,0.3643867924528302,3,3,0.39089900255203247,0.5560915470123291,-0.02920766919851303
